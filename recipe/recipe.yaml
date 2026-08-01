@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-o11y
-  version: "0.8.0"
+  version: "0.9.0"
   python_min: "3.12"
 
 package:
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/django_o11y-${{ version }}.tar.gz
-  sha256: 92e0389023022e55f2bce7a76b2d1a3ce5ba2074c7eb4bc7ae35d971c3174dfe
+  sha256: 3bd99c5a009d4bf82ea9b584b2ee30c9313b866ebcfef1ea38a9fb103ab4ae88
 
 build:
   number: 0
